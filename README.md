@@ -8,6 +8,8 @@ The game uses:
 - **pygame** for audio clips  
 - A virtual environment for clean package management
 
+The match will be of 3 overs (18 balls) and will end if the batting side loses 2 wickets.
+
 To make running the program easier, two launcher scripts are included:
 
 - `run_windows.bat` → for **Windows**
